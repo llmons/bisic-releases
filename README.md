@@ -1,6 +1,6 @@
 # bisic Windows 发布页
 
-[bisic](https://github.com/llmons/bisic) 的 Windows 安装包发布页。本仓库只存放安装包，不存放源码。
+bisic 的 Windows 安装包发布页。本仓库只存放安装包，不存放源码。
 
 ## 下载最新版
 
